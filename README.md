@@ -1,1 +1,16 @@
-# Week-3-continue.c
+#include<stdio.h>
+int main(){
+printf("25331a05c7\n");
+int marks;
+printf("enter marks:");
+scanf("%d",&marks);
+if(marks>=90)
+printf("grade A");
+else if(marks>=70)
+printf("grade=B");
+else if(marks>=50)
+printf("grade=C");
+else
+printf("fail");
+return 0;
+}
